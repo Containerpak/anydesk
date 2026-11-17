@@ -4,7 +4,7 @@
   "name": "AnyDesk",
   "description": "Connect to remote computers and provide remote support.",
   "version": "8.0.4",
-  "image": "ghcr.io/containerpak/anydesk@sha256:6ae842448f4bbc8ce51ad5e249eadcfff66f4181fff5a2135f4c4f7235793ba0",
+  "image": "ghcr.io/containerpak/anydesk@sha256:f976fe0ce791d9fa16c2faadee10ec329daf546822b0c9af4a0c2ec834122234",
   "runtime_sources": [
     {
       "name": "anydesk_8.0.4_amd64.deb",
